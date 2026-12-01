@@ -89,6 +89,23 @@
       <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-150" href="#contacto">Contacto</a>
     </nav>
     <div class="flex items-center gap-space-sm sm:gap-space-md">
+      <div class="relative" data-currency-switcher-root>
+        <button type="button" data-currency-trigger class="inline-flex items-center gap-space-2xs px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm hover:bg-surface-container transition-colors duration-150" aria-haspopup="true" aria-expanded="false" aria-label="Elegir país y moneda">
+          <span data-currency-flag aria-hidden="true">🇲🇽</span>
+          <span class="hidden sm:inline" data-currency-code>MXN</span>
+          <svg class="w-3.5 h-3.5 text-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div data-currency-menu class="hidden absolute right-0 mt-2 w-56 rounded-lg bg-surface-container-lowest shadow-lg ring-1 ring-outline-variant/40 p-space-2xs z-50" role="menu">
+          <button type="button" class="w-full flex items-center justify-between gap-space-xs px-space-sm py-space-xs rounded text-left hover:bg-surface-container-low transition-colors" data-country="MX" role="menuitemradio" aria-checked="true">
+            <span class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface"><span aria-hidden="true">🇲🇽</span> México <span class="text-outline font-body-sm text-body-sm">MXN</span></span>
+            <svg data-currency-check class="w-4 h-4 text-primary-container" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          </button>
+          <button type="button" class="w-full flex items-center justify-between gap-space-xs px-space-sm py-space-xs rounded text-left hover:bg-surface-container-low transition-colors" data-country="CO" role="menuitemradio" aria-checked="false">
+            <span class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface"><span aria-hidden="true">🇨🇴</span> Colombia <span class="text-outline font-body-sm text-body-sm">COP</span></span>
+            <svg data-currency-check class="w-4 h-4 text-primary-container opacity-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          </button>
+        </div>
+      </div>
       <button type="button" data-open-login class="inline-flex items-center gap-space-xs px-space-lg py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200 transform hover:-translate-y-0.5">
         <span>Login</span>
         <span class="material-symbols-outlined text-base" aria-hidden="true">login</span>
@@ -302,7 +319,7 @@
             <span class="font-badge-caps text-badge-caps px-space-xs py-space-2xs rounded-full bg-primary-fixed/60 text-primary-container font-bold">4G LTE multibanda</span>
             <span class="material-symbols-outlined text-primary" aria-hidden="true">router</span>
           </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">GPS Suntech ST310U</h3>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">GPS Suntech</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Diseñado para vehículos comerciales, camionetas de reparto y automóviles ejecutivos con alta tasa de refresco.</p>
           <div class="space-y-space-xs text-body-sm text-on-surface mb-space-md">
             <div class="flex items-center justify-between py-space-2xs"><span class="text-outline">Batería interna:</span><span class="font-semibold">Backup 450 mAh</span></div>
@@ -318,7 +335,7 @@
             <span class="font-badge-caps text-badge-caps px-space-xs py-space-2xs rounded-full bg-secondary-fixed/70 text-secondary font-bold">IP67 sellado</span>
             <span class="material-symbols-outlined text-secondary" aria-hidden="true">water_drop</span>
           </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">GPS Suntech ST4315B</h3>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">GPS Suntech</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Carcasa hermética de uso rudo para tractocamiones, cajas secas, plataformas y maquinaria pesada expuesta.</p>
           <div class="space-y-space-xs text-body-sm text-on-surface mb-space-md">
             <div class="flex items-center justify-between py-space-2xs"><span class="text-outline">Protección:</span><span class="font-semibold">IP67 polvo y agua</span></div>
@@ -334,7 +351,7 @@
             <span class="font-badge-caps text-badge-caps px-space-xs py-space-2xs rounded-full bg-tertiary-fixed/70 text-tertiary font-bold">ADAS &amp; DSM IA</span>
             <span class="material-symbols-outlined text-tertiary" aria-hidden="true">videocam</span>
           </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">Dashcam IA ST9730</h3>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">Dashcam IA</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Cámara dual inteligente con detección de bostezos, uso de celular al volante y alerta de colisión frontal.</p>
           <div class="space-y-space-xs text-body-sm text-on-surface mb-space-md">
             <div class="flex items-center justify-between py-space-2xs"><span class="text-outline">Resolución:</span><span class="font-semibold">1080p FHD dual</span></div>
@@ -350,7 +367,7 @@
             <span class="font-badge-caps text-badge-caps px-space-xs py-space-2xs rounded-full bg-primary-fixed/60 text-primary font-bold">Precisión 99.5%</span>
             <span class="material-symbols-outlined text-primary" aria-hidden="true">straighten</span>
           </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">Vara diésel ST300F</h3>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs">Vara diésel</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Sensor capacitivo de nivel de combustible calibrado a la medida exacta del tanque de tu camión o cisterna.</p>
           <div class="space-y-space-xs text-body-sm text-on-surface mb-space-md">
             <div class="flex items-center justify-between py-space-2xs"><span class="text-outline">Longitud:</span><span class="font-semibold">Hasta 1500 mm</span></div>
@@ -382,8 +399,8 @@
           <h3 class="font-headline-md text-headline-md text-on-surface font-extrabold mb-space-2xs">Automóvil / Pickup</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Para vehículos particulares, flotillas de ventas y reparto local urbano.</p>
           <div class="flex items-baseline gap-space-2xs mb-space-lg">
-            <span class="font-headline-hero text-headline-hero text-on-surface leading-none font-extrabold">$7,500</span>
-            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">MXN / pago único</span>
+            <span class="font-headline-hero text-headline-hero text-on-surface leading-none font-extrabold" data-price-mxn="7500">$7,500</span>
+            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold" data-currency-label>MXN / pago único</span>
           </div>
           <ul class="space-y-space-xs text-body-sm text-on-surface mb-space-lg">
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check</span><span>Dispositivo GPS 4G LTE homologado</span></li>
@@ -393,7 +410,7 @@
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check</span><span>Soporte 24/7 y garantía de reposición</span></li>
           </ul>
         </div>
-        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm hover:bg-primary-fixed/50 transition-all duration-200" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Autom%C3%B3vil%20de%20%247%2C500" target="_blank" rel="noopener">
+        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm hover:bg-primary-fixed/50 transition-all duration-200" data-wa-phone="525586491565" data-wa-plan="Automóvil" data-wa-amount-mxn="7500" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Autom%C3%B3vil%20de%20%247%2C500" target="_blank" rel="noopener">
           <span>Contratar plan Auto</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
         </a>
       </div>
@@ -407,8 +424,8 @@
           <h3 class="font-headline-md text-headline-md text-on-surface font-extrabold mb-space-2xs">Tractocamión / Quinta</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Aseguramiento de cabina para transporte de carga pesada nacional e internacional.</p>
           <div class="flex items-baseline gap-space-2xs mb-space-lg">
-            <span class="font-headline-hero text-headline-hero text-primary-container leading-none font-extrabold">$7,500</span>
-            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">MXN / pago único</span>
+            <span class="font-headline-hero text-headline-hero text-primary-container leading-none font-extrabold" data-price-mxn="8500">$8,500</span>
+            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold" data-currency-label>MXN / pago único</span>
           </div>
           <ul class="space-y-space-xs text-body-sm text-on-surface mb-space-lg">
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-container text-base" aria-hidden="true">check_circle</span><span class="font-semibold">GPS grado industrial robusto 4G LTE</span></li>
@@ -419,7 +436,7 @@
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-container text-base" aria-hidden="true">check_circle</span><span>Soporte telefónico de cabina 24/7/365</span></li>
           </ul>
         </div>
-        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Tractocami%C3%B3n%20de%20%247%2C500" target="_blank" rel="noopener">
+        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200" data-wa-phone="525586491565" data-wa-plan="Tractocamión" data-wa-amount-mxn="8500" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Tractocami%C3%B3n%20de%20%248%2C500" target="_blank" rel="noopener">
           <span>Contratar tractocamión</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
         </a>
       </div>
@@ -432,8 +449,8 @@
           <h3 class="font-headline-md text-headline-md text-on-surface font-extrabold mb-space-2xs">Plataforma / Remolque</h3>
           <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Localizador hermético IP67 con batería de larga duración para cajas secas o refrigeradas.</p>
           <div class="flex items-baseline gap-space-2xs mb-space-lg">
-            <span class="font-headline-hero text-headline-hero text-on-surface leading-none font-extrabold">$9,500</span>
-            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">MXN / pago único</span>
+            <span class="font-headline-hero text-headline-hero text-on-surface leading-none font-extrabold" data-price-mxn="9500">$9,500</span>
+            <span class="font-label-sm text-label-sm text-outline uppercase font-semibold" data-currency-label>MXN / pago único</span>
           </div>
           <ul class="space-y-space-xs text-body-sm text-on-surface mb-space-lg">
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-base" aria-hidden="true">check</span><span>GPS sellado IP67 anti-agua y lodo</span></li>
@@ -443,7 +460,7 @@
             <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-base" aria-hidden="true">check</span><span>1 año de plataforma satelital incluido</span></li>
           </ul>
         </div>
-        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md shadow-sm hover:bg-secondary-fixed/50 transition-all duration-200" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Plataforma%20de%20%249%2C500" target="_blank" rel="noopener">
+        <a class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md shadow-sm hover:bg-secondary-fixed/50 transition-all duration-200" data-wa-phone="525586491565" data-wa-plan="Plataforma" data-wa-amount-mxn="9500" href="https://wa.me/525586491565?text=Hola%2C%20me%20interesa%20el%20plan%20Plataforma%20de%20%249%2C500" target="_blank" rel="noopener">
           <span>Contratar plataforma</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
         </a>
       </div>
@@ -649,7 +666,7 @@
       <div class="pl-9 space-y-1.5">
         <p class="font-label-sm text-label-sm text-outline">Opciones sugeridas:</p>
         <div class="flex flex-wrap gap-1.5">
-          <button class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-xs font-semibold shadow-sm hover:bg-primary-fixed/40 transition-colors text-left" data-quick-option="Cotizar para Tractocamión ($7,500 MXN)">🚛 Cotizar tractocamión</button>
+          <button class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-xs font-semibold shadow-sm hover:bg-primary-fixed/40 transition-colors text-left" data-quick-option="Cotizar para Tractocamión ($8,500 MXN)">🚛 Cotizar tractocamión</button>
           <button class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-xs font-semibold shadow-sm hover:bg-primary-fixed/40 transition-colors text-left" data-quick-option="Ver planes y precios disponibles">💳 Ver precios</button>
           <button class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-xs font-semibold shadow-sm hover:bg-primary-fixed/40 transition-colors text-left" data-quick-option="¿Cómo funciona el paro de motor remoto?">🛑 Paro de motor</button>
           <button class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-secondary text-xs font-semibold shadow-sm hover:bg-secondary-fixed/50 transition-colors text-left" data-quick-option="Hablar con un asesor comercial humano">👤 Asesor humano (WhatsApp)</button>

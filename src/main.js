@@ -4,6 +4,7 @@ import { initLoginModal } from './modules/loginModal.js';
 import { initChatWidget } from './modules/chatWidget.js';
 import { initLeadForm } from './modules/leadForm.js';
 import { initMobileNav } from './modules/mobileNav.js';
+import { initCurrencySwitcher } from './modules/currencySwitcher.js';
 
 document.documentElement.classList.remove('no-js');
 document.body.classList.remove('no-js');
@@ -13,3 +14,4 @@ initLoginModal();
 initChatWidget();
 initLeadForm();
 initMobileNav();
+initCurrencySwitcher();
