@@ -589,7 +589,7 @@
 </div>
 </main>
 
-<!-- ==================== LOGIN MOCKUP MODAL ==================== -->
+<!-- ==================== LOGIN LAUNCHER MODAL ==================== -->
 <div class="fixed inset-0 z-[70] hidden items-center justify-center p-space-md" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
   <div class="absolute inset-0 bg-on-surface/40 backdrop-blur-sm" data-close-login></div>
   <div class="relative w-full max-w-md bg-surface-container-lowest rounded-lg shadow-2xl p-space-xl">
@@ -601,39 +601,13 @@
         <span class="material-symbols-outlined text-2xl" aria-hidden="true">satellite_alt</span>
       </span>
       <h2 class="font-headline-sm text-headline-sm text-on-surface font-bold" id="login-modal-title">Consola de monitoreo Nextracking</h2>
-      <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-2xs">Accede a la plataforma de rastreo satelital de tu flota.</p>
+      <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-2xs">Tu usuario y contraseña se capturan en la ventana segura de la consola, nunca aquí.</p>
     </div>
-    <form class="space-y-space-md" id="login-form" novalidate>
-      <div>
-        <label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-space-2xs" for="login-user">Usuario o correo</label>
-        <div class="relative">
-          <span class="material-symbols-outlined absolute left-space-sm top-1/2 -translate-y-1/2 text-outline text-lg" aria-hidden="true">person</span>
-          <input class="w-full pl-space-2xl pr-space-md py-space-sm rounded bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="login-user" name="usuario" type="text" placeholder="operador@miempresa.com" autocomplete="username" required />
-        </div>
-      </div>
-      <div>
-        <div class="flex items-center justify-between mb-space-2xs">
-          <label class="block font-label-sm text-label-sm font-semibold text-on-surface" for="login-pass">Contraseña</label>
-          <a class="font-label-sm text-label-sm text-primary hover:underline" href="#">¿Olvidaste tu contraseña?</a>
-        </div>
-        <div class="relative">
-          <span class="material-symbols-outlined absolute left-space-sm top-1/2 -translate-y-1/2 text-outline text-lg" aria-hidden="true">lock</span>
-          <input class="w-full pl-space-2xl pr-space-2xl py-space-sm rounded bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="login-pass" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required />
-          <button type="button" class="absolute right-space-sm top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" id="login-toggle-pass" aria-label="Mostrar contraseña">
-            <span class="material-symbols-outlined text-lg" aria-hidden="true" id="login-toggle-pass-icon">visibility</span>
-          </button>
-        </div>
-      </div>
-      <label class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
-        <input class="rounded border-outline-variant text-primary focus:ring-primary-container" type="checkbox" name="recordarme" />
-        <span>Mantener sesión iniciada</span>
-      </label>
-      <button class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200" type="submit">
-        <span>Ingresar a la consola</span>
-        <span class="material-symbols-outlined text-base" aria-hidden="true">login</span>
-      </button>
-      <p class="hidden font-body-sm text-body-sm text-center text-secondary" id="login-form-status" role="status" aria-live="polite"></p>
-    </form>
+    <button class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200" type="button" id="login-launch-btn">
+      <span>Abrir consola de rastreo</span>
+      <span class="material-symbols-outlined text-base" aria-hidden="true">login</span>
+    </button>
+    <p class="hidden font-body-sm text-body-sm text-center text-secondary mt-space-sm" id="login-form-status" role="status" aria-live="polite"></p>
     <p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-space-lg">¿Aún no tienes cuenta? <a class="text-primary font-semibold hover:underline" href="#contacto" data-close-login>Contrata un plan</a> y te damos acceso.</p>
   </div>
 </div>
