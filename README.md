@@ -35,7 +35,7 @@ src/
   styles/main.css         Tailwind + animaciones de scroll-reveal
   modules/
     scrollReveal.js        Animaciones de aparición al hacer scroll (IntersectionObserver)
-    loginModal.js           Modal de acceso a la consola (mockup visual, sin autenticación real)
+    loginModal.js           Botón de acceso: abre la consola Wialon en popup (ver docs/login-wialon-popup.md)
     chatWidget.js            Asistente virtual flotante (reglas simples, sin IA real)
     leadForm.js               Envío del formulario de cotización al backend de leads
   assets/images/            Fotografías e imagen del logo (WebP)
@@ -74,6 +74,12 @@ despliegue completas en [`apps-script/README.md`](apps-script/README.md).
 - `scripts/generate-placeholders.mjs` — genera placeholders de marca mientras
   no existan las imágenes finales, para que el build nunca falle por archivos
   faltantes.
+
+## Acceso a la consola (login)
+
+El botón "Login" abre la consola Wialon en una ventana emergente propia —
+detalle de la implementación, restricciones y limitaciones conocidas en
+[`docs/login-wialon-popup.md`](docs/login-wialon-popup.md).
 
 ## Despliegue
 
