@@ -8,7 +8,7 @@
  */
 
 const SHEET_NAME = 'Leads';
-const NOTIFY_EMAIL = 'antonio.prado@addv.mx'; // Correo de pruebas. Cambiar a nextrackingmexico@gmail.com en producción.
+const NOTIFY_EMAIL = 'contacto@nextracking.com.mx'; // Bandeja oficial de cotizaciones.
 
 function doPost(e) {
   try {

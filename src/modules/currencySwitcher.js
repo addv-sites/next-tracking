@@ -55,7 +55,6 @@ export function initCurrencySwitcher() {
 
   const priceEls = document.querySelectorAll('[data-price-mxn]');
   const currencyLabelEls = document.querySelectorAll('[data-currency-label]');
-  const waLinks = document.querySelectorAll('[data-wa-plan]');
   const quickOptionBtn = document.querySelector('[data-quick-option*="Tractocamión"]');
 
   const state = {
@@ -73,14 +72,7 @@ export function initCurrencySwitcher() {
     });
 
     currencyLabelEls.forEach((el) => {
-      el.textContent = `${country.currency} / pago único`;
-    });
-
-    waLinks.forEach((a) => {
-      const mxn = Number(a.dataset.waAmountMxn);
-      const price = pending ? '' : formatPrice(mxn, state.country, state.rate);
-      const message = `Hola, me interesa el plan ${a.dataset.waPlan} de ${price}`;
-      a.href = `https://wa.me/${a.dataset.waPhone}?text=${encodeURIComponent(message)}`;
+      el.textContent = `${country.currency} aprox. · costo final por cotización`;
     });
 
     if (quickOptionBtn) {

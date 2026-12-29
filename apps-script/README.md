@@ -11,8 +11,8 @@ envía un correo de aviso.
 3. Borra el contenido de `Code.gs` y pega el contenido completo de
    `apps-script/leads-webapp.gs` de este repo.
 4. Revisa la constante `NOTIFY_EMAIL` en el script:
-   - Ya está en modo prueba: `antonio.prado@addv.mx`.
-   - Cuando quieras producción, cámbiala a `nextrackingmexico@gmail.com` (o la que decidan) y vuelve a desplegar (paso 6, "Nueva implementación").
+   - Ya está configurada a la bandeja oficial de cotizaciones: `contacto@nextracking.com.mx`.
+   - Si cambia la bandeja, actualiza la constante y vuelve a desplegar (paso 6, "Nueva implementación").
 5. Guarda el proyecto (ícono de disco / Ctrl+S). Nómbralo "Nextracking Leads Backend".
 6. **Implementar → Nueva implementación**:
    - Tipo: **Aplicación web**.
