@@ -18,11 +18,11 @@ function wireQuoteForm(form) {
   const status = form.querySelector('[data-form-status]');
   const defaultLabel = submitLabel ? submitLabel.textContent : '';
 
-  function setStatus(message, tone) {
+  function setError(message) {
     if (!status) return;
     status.textContent = message;
-    status.classList.remove('hidden', 'text-secondary', 'text-error', 'text-on-surface-variant');
-    status.classList.add(tone === 'error' ? 'text-error' : tone === 'ok' ? 'text-secondary' : 'text-on-surface-variant');
+    status.classList.remove('hidden');
+    status.classList.add('text-error');
   }
 
   form.addEventListener('submit', async (e) => {
@@ -34,7 +34,7 @@ function wireQuoteForm(form) {
     }
 
     if (!WEBAPP_URL) {
-      setStatus('El envío a Sheets aún no está configurado (falta VITE_LEADS_WEBAPP_URL). Llámanos al 55 8649 1565 mientras tanto.', 'error');
+      setError('El envío a Sheets aún no está configurado (falta VITE_LEADS_WEBAPP_URL). Llámanos al 55 8649 1565 mientras tanto.');
       return;
     }
 
@@ -54,11 +54,10 @@ function wireQuoteForm(form) {
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(payload),
       });
-      setStatus('¡Gracias! Un asesor de Nextracking se comunicará contigo en menos de 15 minutos.', 'ok');
       form.reset();
-      form.dispatchEvent(new CustomEvent('quote-sent'));
+      form.dispatchEvent(new CustomEvent('quote-sent', { bubbles: true }));
     } catch (err) {
-      setStatus('No pudimos enviar tu solicitud en línea. Llámanos directo al 55 8649 1565.', 'error');
+      setError('No pudimos enviar tu solicitud en línea. Llámanos directo al 55 8649 1565.');
     } finally {
       submitBtn?.removeAttribute('disabled');
       if (submitLabel) submitLabel.textContent = defaultLabel;
@@ -116,9 +115,46 @@ export function initQuoteModal() {
 
   closeTriggers.forEach((btn) => btn.addEventListener('click', close));
 
-  form?.addEventListener('quote-sent', () => setTimeout(close, 1800));
+  form?.addEventListener('quote-sent', close);
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
   });
+}
+
+const SUCCESS_AUTO_CLOSE_MS = 6000;
+
+export function initQuoteSuccessModal() {
+  const modal = document.getElementById('quote-success-modal');
+  if (!modal) return;
+
+  const closeTriggers = modal.querySelectorAll('[data-close-success]');
+  let lastFocused = null;
+  let autoCloseTimer = null;
+
+  function open() {
+    lastFocused = document.activeElement;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+    modal.querySelector('[data-close-success]')?.focus();
+    clearTimeout(autoCloseTimer);
+    autoCloseTimer = setTimeout(close, SUCCESS_AUTO_CLOSE_MS);
+  }
+
+  function close() {
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.style.overflow = '';
+    clearTimeout(autoCloseTimer);
+    if (lastFocused instanceof HTMLElement) lastFocused.focus();
+  }
+
+  closeTriggers.forEach((btn) => btn.addEventListener('click', close));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
+  });
+
+  document.addEventListener('quote-sent', open);
 }

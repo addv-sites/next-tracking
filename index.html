@@ -775,6 +775,31 @@
   </div>
 </div>
 
+<!-- ==================== MODAL CONFIRMACIÓN DE ENVÍO ==================== -->
+<div class="fixed inset-0 z-[80] hidden items-center justify-center p-space-md" id="quote-success-modal" role="dialog" aria-modal="true" aria-labelledby="quote-success-title">
+  <div class="absolute inset-0 bg-on-surface/40 backdrop-blur-sm" data-close-success></div>
+  <div class="relative w-full max-w-sm bg-surface-container-lowest rounded-lg shadow-2xl p-space-xl text-center">
+    <button type="button" class="absolute top-space-md right-space-md w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors" data-close-success aria-label="Cerrar">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+    </button>
+
+    <div class="qs-stage mx-auto mb-space-sm text-primary-container">
+      <div class="qs-track"><i></i></div>
+      <svg class="qs-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V8a1 1 0 0 1 1-1h10v9"/><path d="M13 10h4l3 3v3h-7"/><circle cx="6" cy="17" r="1.6" fill="currentColor"/><circle cx="16" cy="17" r="1.6" fill="currentColor"/></svg>
+      <svg class="qs-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Z"/></svg>
+      <div class="qs-ring"></div>
+      <div class="qs-badge bg-secondary-container">
+        <span class="material-symbols-outlined text-on-secondary-container" style="font-size:16px" aria-hidden="true">check</span>
+      </div>
+    </div>
+
+    <h2 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-2xs" id="quote-success-title">¡Solicitud enviada!</h2>
+    <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">Gracias, ya tenemos tu información. Un asesor de Nextracking te contactará a la brevedad, en un plazo no mayor a 24 horas.</p>
+    <button type="button" class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_10px_20px_-3px_rgba(0,98,255,0.35)] hover:bg-primary transition-all duration-200" data-close-success>Entendido</button>
+    <div class="qs-timer mt-space-md"><i></i></div>
+  </div>
+</div>
+
 <!-- ==================== ASISTENTE VIRTUAL FLOTANTE ==================== -->
 <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
   <div class="hidden mb-4 w-[360px] sm:w-[400px] max-w-[calc(100vw-32px)] bg-surface-container-lowest rounded-lg shadow-2xl overflow-hidden transition-all duration-300" id="virtual-assistant-window">

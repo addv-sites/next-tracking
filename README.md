@@ -37,7 +37,8 @@ src/
     scrollReveal.js        Animaciones de aparición al hacer scroll (IntersectionObserver)
     loginModal.js           Botón de acceso: abre la consola Wialon en popup (ver docs/login-wialon-popup.md)
     chatWidget.js            Asistente virtual flotante (reglas simples, sin IA real)
-    leadForm.js               Envío del formulario de cotización al backend de leads
+    leadForm.js               Envío del formulario de cotización (inline y modal "Cotiza tu paquete") al backend
+                               de leads, y el modal de confirmación animado tras enviar
   assets/images/            Fotografías e imagen del logo (WebP)
 public/                  Archivos estáticos servidos tal cual (favicons, manifest, robots, sitemap)
 apps-script/             Backend de leads (Google Apps Script) + guía de despliegue
@@ -61,9 +62,20 @@ Actions → New repository secret*.
 
 ## Captura de leads (Google Sheets + correo)
 
-El formulario de cotización envía los datos a un Google Apps Script Web App
-que los guarda en una hoja de cálculo y notifica por correo. Instrucciones de
-despliegue completas en [`apps-script/README.md`](apps-script/README.md).
+Hay dos puntos de entrada al mismo formulario de cotización — el inline de
+`#contacto` y el modal "Cotiza tu paquete" que abren los botones de la
+sección `#planes` (`data-open-quote`, precarga el paquete elegido) — y
+ambos envían los datos al mismo Google Apps Script Web App, que los guarda
+en la misma hoja de cálculo y notifica por correo a
+`contacto@nextracking.com.mx`. Instrucciones de despliegue completas en
+[`apps-script/README.md`](apps-script/README.md).
+
+Al enviar cualquiera de los dos formularios se dispara un evento
+`quote-sent` que abre `#quote-success-modal`: una confirmación animada
+("un vehículo recorre su ruta hasta un pin y confirma con check") con
+cierre automático a los 6s, botón "Entendido", clic fuera y Esc. No hay
+precios fijos visibles en el sitio — las tarjetas de planes muestran
+"desde $X" y dirigen siempre a cotización.
 
 ## Imágenes
 
